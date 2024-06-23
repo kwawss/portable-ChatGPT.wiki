@@ -1,5 +1,3 @@
-portable-ChatGPT project report
-
 ## Team Workers
 電機3B 01053104 游恩傑
 
